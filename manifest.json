@@ -16,7 +16,7 @@
       "safetyNotes": "仅在聊天窗口内运行（renderer.extension）：只观察你的文字选中，并把一个引用标记写进输入框草稿；不读文件、不联网、不调用智能体，也不会自动发送。"
     }
   },
-  "author": "local",
+  "author": "LumiHy",
   "license": "MIT",
   "main": "main.js",
   "renderer": "renderer/index.mjs",
