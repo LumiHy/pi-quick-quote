@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.lumihy.quick-quote",
   "name": "快捷引用",
-  "version": "0.1.3",
+  "version": "0.1.2",
   "description": "选中对话里的任意一段，点一下浮出的「引用」按钮，立刻变成输入框里的引用 chip。",
   "i18n": {
     "en": {

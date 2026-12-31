@@ -22,8 +22,8 @@ PI-Desktop 插件（id：`io.github.lumihy.quick-quote`）。
 
 ### 方式二：安装 `.piplug` 安装包
 
-1. 打开 [Releases](https://github.com/LumiHy/pi-quick-quote/releases/latest)，下载 `io.github.lumihy.quick-quote-0.1.3.piplug`
-   （直达链接：[io.github.lumihy.quick-quote-0.1.3.piplug](https://github.com/LumiHy/pi-quick-quote/releases/download/v0.1.3/io.github.lumihy.quick-quote-0.1.3.piplug)）。
+1. 打开 [Releases](https://github.com/LumiHy/pi-quick-quote/releases/latest)，下载 `io.github.lumihy.quick-quote-0.1.2.piplug`
+   （直达链接：[io.github.lumihy.quick-quote-0.1.2.piplug](https://github.com/LumiHy/pi-quick-quote/releases/download/v0.1.2/io.github.lumihy.quick-quote-0.1.2.piplug)）。
 2. PI-Desktop → **Extensions → Installed → Install package**，选中这个 `.piplug` 文件。
 3. 启用插件，允许 `renderer.extension`。
 4. 重启 PI-Desktop（或 **Reload plugin**）。
