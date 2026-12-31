@@ -1,8 +1,8 @@
 # 快捷引用 · Quick Quote
 
-PI-client 插件（id：`io.github.lumihy.quick-quote`）。
+PI-Desktop 插件（id：`io.github.lumihy.quick-quote`）。
 
-给 PI-client 加的一步引用：**在对话里选中一段文字，点一下浮出的「引用」按钮，输入框里就多出一个引用 chip**，光标紧跟在 chip 后面，直接写你的回复就行。
+给 PI-Desktop 加的一步引用：**在对话里选中一段文字，点一下浮出的「引用」按钮，输入框里就多出一个引用 chip**，光标紧跟在 chip 后面，直接写你的回复就行。
 
 对比「引用回复」那类老插件：不用在弹窗里填内容，也不用再点一次「插入到输入框」——从选中到进输入框只要一次点击。
 
@@ -10,42 +10,44 @@ PI-client 插件（id：`io.github.lumihy.quick-quote`）。
 
 ## 安装
 
-三种方式，任选一种。装完都要**授权 `renderer.extension`**，否则选区旁的按钮不会出现。
+装完都要**授权 `renderer.extension`**，否则选区旁的按钮不会出现。
 
-### 方式一：从插件市场安装（推荐）
+### 方式一：从插件中心安装（推荐）
 
-1. 打开 <https://plugins.aiuo.net/plugins/io.github.lumihy.quick-quote>（或 PI-client 里的插件市场，搜「快捷引用 / Quick Quote」）。
-2. 点「安装」。
-3. 回到 PI-client → 插件页，确认「快捷引用」已启用，并在权限提示里允许 **`renderer.extension`**。
-4. 重启 PI-client（或刷新插件页）后生效。
+1. 在 PI-Desktop 里：**Extensions → Marketplace**，搜索「快捷引用」或「Quick Quote」。
+   （也可以直接打开插件页：<https://plugins.aiuo.net/plugins/io.github.lumihy.quick-quote>）
+2. 点 **Install**。
+3. 回到 **Extensions → Installed**，确认「快捷引用」已启用；首次启用时允许 **`renderer.extension`** 权限。
+4. 重启 PI-Desktop（或在 Extensions 里点一下 **Reload plugin**）后生效。
 
-### 方式二：安装 `.piplug` 插件包
+### 方式二：安装 `.piplug` 安装包
 
-1. 下载本仓库 `dist/io.github.lumihy.quick-quote-0.1.2.piplug`（或自己打包，见「开发与验证」）。
-2. PI-client → 插件页 → 「安装插件包」→ 选中这个 `.piplug` 文件。
-3. 启用插件，授权 `renderer.extension`。
-4. 重启 PI-client（或刷新插件页）。
+1. 打开 [Releases](https://github.com/LumiHy/pi-quick-quote/releases/latest)，下载 `io.github.lumihy.quick-quote-0.1.2.piplug`
+   （直达链接：[io.github.lumihy.quick-quote-0.1.2.piplug](https://github.com/LumiHy/pi-quick-quote/releases/download/v0.1.2/io.github.lumihy.quick-quote-0.1.2.piplug)）。
+2. PI-Desktop → **Extensions → Installed → Install package**，选中这个 `.piplug` 文件。
+3. 启用插件，允许 `renderer.extension`。
+4. 重启 PI-Desktop（或 **Reload plugin**）。
 
-### 方式三：加载本地目录（开发用）
+### 方式三：加载本地源码目录（开发用）
 
-1. 把本仓库克隆/下载到本地，例如 `D:\pi-1\pi-quick-quote`。
-2. PI-client → 插件页 → 「加载本地插件」→ 选择**含 `manifest.json` 的那一层目录**（不是 `dist/`）。
-3. 启用插件，授权 `renderer.extension`。
-4. 改代码后停用再启用该插件即可重载。
+1. 把本仓库克隆/下载到本地任意目录。
+2. PI-Desktop → **Extensions → Installed → Load local plugin**，选择**含 `manifest.json` 的那一层目录**。
+3. 启用插件，允许 `renderer.extension`。
+4. 改代码后在 Extensions 里点 **Reload plugin**（或停用再启用）即可重载。
 
 ### 卸载
 
-插件页里停用或删除「快捷引用」即可：按钮、注入的样式和事件监听会一起移除，不留下任何东西。
+在 **Extensions → Installed** 里停用或删除「快捷引用」即可：按钮、注入的样式和事件监听会一起移除，不留下任何东西。
 
 ### 装好后的自检
 
-1. 插件页里「快捷引用」状态是**已启用**，权限列表里能看到 `renderer.extension`（没有「未授权」提示）。
-2. 随便是哪个对话，用鼠标选中助手回复里的一句话 → 选区上方出现蓝色 `引用` 小按钮。
+1. **Extensions → Installed** 里「快捷引用」状态是已启用，权限列表里能看到 `renderer.extension`（没有未授权提示）。
+2. 随便哪个对话，用鼠标选中助手回复里的一句话 → 选区上方出现 `引用` 小按钮。
 3. 点它 → 输入框出现一个 `❝ 原文…` 的引用条，光标就在它后面，可以直接打字；不发消息也可以删掉 chip。
 
-三条都过就是装好了。任意一条不过，看下面「排错」；还不行就带上 PI-client 版本号（本插件在 0.25.2 上验证）来问。
+三条都过就是装好了。任意一条不过，看下面「排错」；还不行就带上你的 PI-Desktop 版本号来问。
 
-> 早期版本（0.1.0 / 0.1.1）的 id 是 `pi.quick-quote`，市场保留前缀，现已改名为 `io.github.lumihy.quick-quote`。若你装过旧版，先在插件页把它删掉再装 0.1.2，避免两份同时启用。
+> 早期版本（0.1.0 / 0.1.1）的 id 是 `pi.quick-quote`（`pi.` 是插件中心保留前缀），现已改名为 `io.github.lumihy.quick-quote`。若你装过旧版，先在 Extensions 里把它删掉再装 0.1.2，避免两份同时启用。
 
 ---
 
@@ -96,7 +98,6 @@ PI-client 插件（id：`io.github.lumihy.quick-quote`）。
 | `renderer/index.mjs` | 选区观察、浮动按钮、写入 chip、光标复位 |
 | `renderer/quote.mjs` | 纯逻辑：引用块与出处行生成、草稿规划、chip 标签（可在 node 里测） |
 | `test/` | 纯逻辑单元测试 |
-| `dist/` | 打好的 `.piplug` 安装包（不进 git 也可以，发布时以源码为准） |
 
 ## 用到的宿主契约
 
@@ -110,12 +111,14 @@ PI-client 插件（id：`io.github.lumihy.quick-quote`）。
 
 | 现象 | 处理 |
 | --- | --- |
-| 选中文字后没有出现「引用」按钮 | 插件页确认已启用并已授权 `renderer.extension`；重启 PI-client |
+| 选中文字后没有出现「引用」按钮 | Extensions 里确认已启用并已授权 `renderer.extension`；重启 PI-Desktop |
 | 点了没反应 / 提示读不到草稿 | 先让输入框失焦（点一下空白处）再点一次「引用」 |
 | 输入框里 chip 长得不像预览条 | 宿主对 chip 的样式优先级更高；内容不受影响，仍会按引用块发送 |
-| 发出了引用块但没有出处行 | 当前 PI-client 版本的消息行上没有角色属性；把该消息行的 outerHTML 发我即可接上 |
+| 发出了引用块但没有出处行 | 当前 PI-Desktop 版本的消息行上没有角色属性；到仓库提 issue 并附上该消息行的 outerHTML 即可接上 |
 
 ## 开发与验证
+
+在仓库根目录运行：
 
 ```bash
 node --check main.js
@@ -124,12 +127,7 @@ node --check renderer/index.mjs
 node --test test/quote.test.mjs test/anchor.test.mjs
 ```
 
-打包（PI-client 的插件校验与打 `.piplug`）：
-
-```text
-PluginCheck  D:\pi-1\pi-quick-quote
-PluginPack   D:\pi-1\pi-quick-quote
-```
+打包 `.piplug`：在 PI-Desktop 里对插件目录运行插件校验与打包（生成到 `dist/`）。
 
 ## License
 
