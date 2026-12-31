@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.lumihy.quick-quote",
+  "name": "快捷引用",
+  "version": "0.1.2",
+  "description": "选中对话里的任意一段，点一下浮出的「引用」按钮，立刻变成输入框里的引用 chip。",
+  "i18n": {
+    "en": {
+      "name": "Quick Quote",
+      "description": "Select a passage in a conversation and click the floating Quote button once: it lands in the composer as a quote chip, ready for your reply.",
+      "safetyNotes": "Runs only in the chat window with the renderer.extension permission: it watches your text selection and writes a quote mark into the composer draft. No file, network or agent access, and nothing is sent until you press Send."
+    },
+    "zh-CN": {
+      "name": "快捷引用",
+      "description": "选中对话里的任意一段，点一下浮出的「引用」按钮，立刻变成输入框里的引用 chip，接着写回复即可。",
+      "safetyNotes": "仅在聊天窗口内运行（renderer.extension）：只观察你的文字选中，并把一个引用标记写进输入框草稿；不读文件、不联网、不调用智能体，也不会自动发送。"
+    }
+  },
+  "author": "local",
+  "license": "MIT",
+  "main": "main.js",
+  "renderer": "renderer/index.mjs",
+  "rendererActions": ["composer.readDraft", "composer.replaceDraft"],
+  "permissions": ["renderer.extension"],
+  "engines": {
+    "piDesktop": ">=0.1.0"
+  },
+  "activationEvents": ["onStartup"],
+  "categories": ["productivity"]
+}
