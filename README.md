@@ -22,8 +22,8 @@ PI-Desktop 插件（id：`io.github.lumihy.quick-quote`）。
 
 ### 方式二：安装 `.piplug` 安装包
 
-1. 打开 [Releases](https://github.com/LumiHy/pi-quick-quote/releases/latest)，下载 `io.github.lumihy.quick-quote-0.1.2.piplug`
-   （直达链接：[io.github.lumihy.quick-quote-0.1.2.piplug](https://github.com/LumiHy/pi-quick-quote/releases/download/v0.1.2/io.github.lumihy.quick-quote-0.1.2.piplug)）。
+1. 打开 [Releases](https://github.com/LumiHy/pi-quick-quote/releases/latest)，下载 `io.github.lumihy.quick-quote-0.1.3.piplug`
+   （直达链接：[io.github.lumihy.quick-quote-0.1.3.piplug](https://github.com/LumiHy/pi-quick-quote/releases/download/v0.1.3/io.github.lumihy.quick-quote-0.1.3.piplug)）。
 2. PI-Desktop → **Extensions → Installed → Install package**，选中这个 `.piplug` 文件。
 3. 启用插件，允许 `renderer.extension`。
 4. 重启 PI-Desktop（或 **Reload plugin**）。
@@ -47,7 +47,7 @@ PI-Desktop 插件（id：`io.github.lumihy.quick-quote`）。
 
 三条都过就是装好了。任意一条不过，看下面「排错」；还不行就带上你的 PI-Desktop 版本号来问。
 
-> 早期版本（0.1.0 / 0.1.1）的 id 是 `pi.quick-quote`（`pi.` 是插件中心保留前缀），现已改名为 `io.github.lumihy.quick-quote`。若你装过旧版，先在 Extensions 里把它删掉再装 0.1.2，避免两份同时启用。
+> 早期版本（0.1.0 / 0.1.1）的 id 是 `pi.quick-quote`（`pi.` 是插件中心保留前缀），现已改名为 `io.github.lumihy.quick-quote`。若你装过旧版，先在 Extensions 里把它删掉再装新版，避免两份同时启用。
 
 ---
 
